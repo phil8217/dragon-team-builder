@@ -1,10 +1,20 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
-  "accessed_at": "2026-12-01",
-  "last_checked_at": "2026-12-01 09:29:00",
+  "accessed_at": "2026-12-02",
+  "last_checked_at": "2026-12-02 18:26:53",
   "index_pages": 2,
-  "notice_count": 130,
+  "notice_count": 131,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261202/8388.html",
+      "title": "【公告】12月2日更新公告",
+      "date": "2026-12-02",
+      "new_characters": [
+        "夢魘精靈‧時崎狂三"
+      ],
+      "updates_character_values": true,
+      "content_hash": "9d75bb043abda0edee90e186bfd7afdaa9b401a6b84ecadee94e64fedecbc41d"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261125/8377.html",
       "title": "【公告】11月25日更新公告",
