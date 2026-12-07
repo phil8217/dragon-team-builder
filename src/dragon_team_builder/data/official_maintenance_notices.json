@@ -1,7 +1,7 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
   "accessed_at": "2026-12-07",
-  "last_checked_at": "2026-12-07 09:03:49",
+  "last_checked_at": "2026-12-07 09:06:18",
   "index_pages": 2,
   "notice_count": 131,
   "notices": [
@@ -155,7 +155,8 @@
       "title": "【公告】8月12日維護更新",
       "date": "2026-08-12",
       "new_characters": [
-        "小惡魔女僕‧瑪莉‧蘿絲"
+        "小惡魔女僕‧瑪莉‧蘿絲",
+        "命運女忍者‧霞"
       ],
       "updates_character_values": true
     },
