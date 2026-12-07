@@ -149,24 +149,44 @@ def _other_optimization_section(text: str) -> str:
     return "\n".join(section)
 
 
-def _new_character_names(text: str) -> list[str]:
-    names = []
-    for line in text.splitlines():
-        if "全新" not in line or "幻靈" not in line:
+def _character_notice_sections(
+    text: str,
+) -> list[tuple[str, str]]:
+    """依公告中的全新幻靈標題切出各角色專屬內容。"""
+
+    lines = text.splitlines()
+    starts: list[tuple[int, str]] = []
+    for index in range(len(lines)):
+        if "全新" not in lines[index]:
             continue
-        match = re.search(r"幻靈[－-]([^\n]+)", line)
-        if match:
+        compact = "".join(lines[index:index + 4])
+        if "全新" not in compact or "幻靈" not in compact:
+            continue
+        match = re.search(r"幻靈[－-](.*)", lines[index])
+        if not match:
+            match = re.search(r"幻靈[－-]", compact)
+            if not match:
+                continue
+            name = ""
+            for following in lines[index + 1:index + 4]:
+                if "‧" in following or "•" in following:
+                    name = following.strip()
+                    break
+        else:
             name = match.group(1).strip()
-            if name and name not in names:
-                names.append(name)
-    for match in re.finditer(
-        r"全新[^。\n]{0,30}?幻靈([^。\n]+?)(?:召喚機率|召喚)",
-        text,
-    ):
-        name = match.group(1).strip()
-        if name and name not in names:
-            names.append(name)
-    return names
+        name = re.sub(r"^幻靈[－-]", "", name).strip()
+        if name and not any(existing == name for _, existing in starts):
+            starts.append((index, name))
+    sections = []
+    for position, (start, name) in enumerate(starts):
+        end = starts[position + 1][0] if position + 1 < len(starts) else len(lines)
+        section = "\n".join(lines[start:end]).strip()
+        sections.append((name, section))
+    return sections
+
+
+def _new_character_names(text: str) -> list[str]:
+    return [name for name, _ in _character_notice_sections(text)]
 
 
 def _has_character_update(

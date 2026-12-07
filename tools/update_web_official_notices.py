@@ -21,6 +21,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from dragon_team_builder.official_updates import (
     _fetch,
     _new_character_names,
+    _character_notice_sections,
     _notice_date,
     _skill_blocks,
     sort_skill_records,
@@ -265,37 +266,33 @@ def new_character_from_notice(
 ) -> list[dict]:
     text = _visible_text(content)
     lines = text.splitlines()
-    names = _new_character_names(text)
     created = []
-    for raw_name in names:
+    for raw_name, character_text in _character_notice_sections(text):
         name = normalized_name(raw_name)
         if apply_official_translation_name(name, records + created):
             continue
         if any(name in existing_character_names(record) for record in records + created):
             continue
-        marker = next(
-            (index for index, line in enumerate(lines) if raw_name in line),
-            None,
-        )
-        if marker is None:
-            continue
-        block = lines[marker:marker + 14]
-        quality = extract_quality(lines, marker)
+        character_lines = character_text.splitlines()
+        quality = extract_quality(character_lines, 0)
         class_name = next(
-            (value for value in CLASS_NAMES if any(line == f"職業：{value}" for line in block)),
+            (
+                value for value in CLASS_NAMES
+                if any(line == f"職業：{value}" for line in character_lines[:14])
+            ),
             "未分類",
         )
         factions = next(
             (
                 [FACTION_NAMES.get(value.strip(), value.strip()) for value in line.split("：", 1)[1].split("、")]
-                for line in block
+                for line in character_lines[:14]
                 if line.startswith("陣營：")
             ),
             [],
         )
         special = []
-        if marker + 1 < len(lines) and "：" not in lines[marker + 1]:
-            special = [item for item in lines[marker + 1].split() if item]
+        if len(character_lines) > 1 and "：" not in character_lines[1]:
+            special = [item for item in character_lines[1].split() if item]
         source = {
             "kind": "official",
             "title": f"台服官方公告：{_notice_date(url)} 維護更新",
@@ -307,7 +304,7 @@ def new_character_from_notice(
         skill_records = []
         discovered_terms = []
         classified_functions = []
-        for skill_type, skill_name, description in _skill_blocks(text):
+        for skill_type, skill_name, description in _skill_blocks(character_text):
             cleaned_description, definitions = clean_skill_description(description)
             discovered_terms.extend(definitions)
             skill_tags = list(dict.fromkeys([

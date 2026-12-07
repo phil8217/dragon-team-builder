@@ -1,9 +1,29 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
-  "accessed_at": "2026-11-19",
+  "accessed_at": "2026-12-07",
+  "last_checked_at": "2026-12-07 09:03:49",
   "index_pages": 2,
-  "notice_count": 129,
+  "notice_count": 131,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261202/8388.html",
+      "title": "【公告】12月2日更新公告",
+      "date": "2026-12-02",
+      "new_characters": [
+        "夢魘精靈‧時崎狂三",
+        "炎之精靈‧五河琴里"
+      ],
+      "updates_character_values": true,
+      "content_hash": "9d75bb043abda0edee90e186bfd7afdaa9b401a6b84ecadee94e64fedecbc41d"
+    },
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261125/8377.html",
+      "title": "【公告】11月25日更新公告",
+      "date": "2026-11-25",
+      "new_characters": [],
+      "updates_character_values": true,
+      "content_hash": "423d07e672e46089245c7f0f60d697c924b091a9f093f70415c96f291d14cd8b"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261118/8360.html",
       "title": "【公告】11月18日維護更新",
@@ -22,7 +42,7 @@
         "裁命女神‧烏爾德"
       ],
       "updates_character_values": true,
-      "content_hash": "17c9e833bd8d2ab3bea254f3b5113cb0339a18bac8927d71e7e98e0e987cb70f"
+      "content_hash": "11dbe14e2f6207960ba31299ee2ae2d3c0225a7d376abaec707c8b7549ce71db"
     },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261104/8323.html",
