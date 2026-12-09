@@ -1,10 +1,18 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
-  "accessed_at": "2026-12-08",
-  "last_checked_at": "2026-12-09 07:19:03",
+  "accessed_at": "2026-12-09",
+  "last_checked_at": "2026-12-09 18:27:11",
   "index_pages": 2,
-  "notice_count": 131,
+  "notice_count": 132,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261209/8401.html",
+      "title": "【公告】12月9日更新公告",
+      "date": "2026-12-09",
+      "new_characters": [],
+      "updates_character_values": true,
+      "content_hash": "3ccb1fb47bb6605782aed7ef55c80a2842ffb0cc22cf354a29dbef9ade36b206"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261202/8388.html",
       "title": "【公告】12月2日更新公告",
