@@ -1,10 +1,20 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
   "accessed_at": "2026-12-16",
-  "last_checked_at": "2026-12-16 09:21:20",
+  "last_checked_at": "2026-12-16 13:43:12",
   "index_pages": 2,
-  "notice_count": 132,
+  "notice_count": 133,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261216/8415.html",
+      "title": "【公告】12月16日更新公告",
+      "date": "2026-12-16",
+      "new_characters": [
+        "劍之精靈‧夜刀神十香"
+      ],
+      "updates_character_values": true,
+      "content_hash": "bee3d4a3bcbbefec4982b6d73d41f9174c48a50769988ec641b7274ea868e391"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261209/8401.html",
       "title": "【公告】12月9日更新公告",
