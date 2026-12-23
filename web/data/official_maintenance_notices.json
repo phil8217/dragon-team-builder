@@ -1,10 +1,20 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
   "accessed_at": "2026-12-23",
-  "last_checked_at": "2026-12-23 13:22:59",
+  "last_checked_at": "2026-12-24 02:50:04",
   "index_pages": 2,
-  "notice_count": 133,
+  "notice_count": 134,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261223/8429.html",
+      "title": "【公告】12月23日更新公告",
+      "date": "2026-12-23",
+      "new_characters": [
+        "墮星魔神‧路西法"
+      ],
+      "updates_character_values": true,
+      "content_hash": "cfcd70bcfb28512c3c2aa387258dc8ff8a225ae7a9f2f22762465e6aecabaf6c"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261216/8415.html",
       "title": "【公告】12月16日更新公告",
