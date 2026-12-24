@@ -1,10 +1,37 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
-  "accessed_at": "2026-12-07",
-  "last_checked_at": "2026-12-07 09:06:18",
+  "accessed_at": "2026-12-24",
   "index_pages": 2,
-  "notice_count": 131,
+  "notice_count": 134,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261223/8429.html",
+      "title": "【公告】12月23日更新公告",
+      "date": "2026-12-23",
+      "new_characters": [
+        "墮星魔神‧路西法"
+      ],
+      "updates_character_values": true,
+      "content_hash": "cfcd70bcfb28512c3c2aa387258dc8ff8a225ae7a9f2f22762465e6aecabaf6c"
+    },
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261216/8415.html",
+      "title": "【公告】12月16日更新公告",
+      "date": "2026-12-16",
+      "new_characters": [
+        "劍之精靈‧夜刀神十香"
+      ],
+      "updates_character_values": true,
+      "content_hash": "bee3d4a3bcbbefec4982b6d73d41f9174c48a50769988ec641b7274ea868e391"
+    },
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261209/8401.html",
+      "title": "【公告】12月9日更新公告",
+      "date": "2026-12-09",
+      "new_characters": [],
+      "updates_character_values": true,
+      "content_hash": "3ccb1fb47bb6605782aed7ef55c80a2842ffb0cc22cf354a29dbef9ade36b206"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261202/8388.html",
       "title": "【公告】12月2日更新公告",

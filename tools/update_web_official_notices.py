@@ -30,6 +30,7 @@ from dragon_team_builder.official_updates import (
     check_official_updates,
 )
 from dragon_team_builder.abilities import classify_abilities
+from dragon_team_builder.quality import normalize_quality
 
 
 WEB_CHARACTER_DATA = ROOT / "web" / "data" / "characters.json"
@@ -274,7 +275,7 @@ def new_character_from_notice(
         if any(name in existing_character_names(record) for record in records + created):
             continue
         character_lines = character_text.splitlines()
-        quality = extract_quality(character_lines, 0)
+        quality = normalize_quality(extract_quality(character_lines, 0))
         class_name = next(
             (
                 value for value in CLASS_NAMES
@@ -354,6 +355,11 @@ def main() -> None:
         raise ValueError("角色資料必須是 JSON 陣列。")
     characters_changed = merge_translation_duplicates(characters)
     for character in characters:
+        quality = character.get("quality", "")
+        normalized_quality = normalize_quality(quality)
+        if normalized_quality != quality:
+            character["quality"] = normalized_quality
+            characters_changed = True
         skills = character.get("skills", [])
         sorted_skills = sort_skill_records(skills)
         if sorted_skills != skills:
