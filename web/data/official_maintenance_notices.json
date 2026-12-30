@@ -1,10 +1,20 @@
 {
   "source": "https://sod.game-beans.com/jx/sodNotice/index.html",
-  "accessed_at": "2026-12-29",
-  "last_checked_at": "2026-12-30 03:45:00",
+  "accessed_at": "2026-12-30",
+  "last_checked_at": "2026-12-30 13:35:56",
   "index_pages": 2,
-  "notice_count": 134,
+  "notice_count": 135,
   "notices": [
+    {
+      "url": "https://sod.game-beans.com/jx/sodNotice/20261230/8441.html",
+      "title": "【公告】12月30日更新公告",
+      "date": "2026-12-30",
+      "new_characters": [
+        "致命笑匠‧格溫普蘭"
+      ],
+      "updates_character_values": true,
+      "content_hash": "16fdccc6190d0276014404bbd7d3319086434d5f9b2b9e34e7d863cdc88de847"
+    },
     {
       "url": "https://sod.game-beans.com/jx/sodNotice/20261223/8429.html",
       "title": "【公告】12月23日更新公告",
